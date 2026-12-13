@@ -3,7 +3,7 @@
 
 package:
   name: r-iswr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 31e21ee7733b304041d50e805029d129ddad0ac56452e3fa04f0f5fad9c9e902
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
